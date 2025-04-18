@@ -1,0 +1,27 @@
+[
+  {
+	"pregunta": "Algo que encuentras en una oficina",
+	"respuestas": [
+	  {
+		"texto": "Computadora",
+		"puntos": 30
+	  },
+	  {
+		"texto": "Silla",
+		"puntos": 25
+	  },
+	  {
+		"texto": "Escritorio",
+		"puntos": 20
+	  },
+	  {
+		"texto": "Tel\u00e9fono",
+		"puntos": 15
+	  },
+	  {
+		"texto": "L\u00e1piz",
+		"puntos": 10
+	  }
+	]
+  }
+]
